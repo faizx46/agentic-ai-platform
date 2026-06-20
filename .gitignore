@@ -1,0 +1,7 @@
+.gradle/
+build/
+.idea/
+*.class
+application.yml
+HELP.md
+gradlew.bat
